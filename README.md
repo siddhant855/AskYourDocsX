@@ -3,6 +3,10 @@
 
 **Live Application:** [Try AskYourDocsX](https://askyourdocsx.streamlit.app/)
 
+## Application Preview
+
+[![AskYourDocsX Dashboard](docs/screenshots/dashboard.webp)](https://askyourdocsx.streamlit.app/)
+
 **Hybrid Retrieval-Augmented Generation for multi-document question answering**
 
 AskYourDocsX is a Python and Streamlit application that enables users to query documents in natural language and receive evidence-linked answers. It combines semantic search, keyword retrieval, rank fusion and neural reranking with Groq-hosted language model inference.
