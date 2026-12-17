@@ -1,25 +1,17 @@
-# UI Framework
-streamlit
-
-# Core LangChain ecosystem
-langchain
-langchain-community
-langchain-text-splitters
-
-# Embeddings
-langchain-huggingface
-sentence-transformers
-
-# Vector Store
-faiss-cpu
-
-# LLM Provider
-langchain-groq
-groq
-
-# Document loaders
-pypdf
-python-docx
-
-# Environment variable management
-python-dotenv
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu ; sys_platform != 'darwin'
+torch==2.8.0 ; sys_platform == 'darwin'
+sentence-transformers==5.1.2
+transformers==4.57.3
+huggingface-hub==0.36.0
+numpy==2.2.6
+faiss-cpu==1.12.0
+streamlit==1.53.1
+PyMuPDF==1.26.7
+python-docx==1.2.0
+openpyxl==3.1.5
+defusedxml==0.7.1
+httpx==0.28.1
+python-dotenv==1.2.1
+pandas==2.3.3
+plotly==6.5.0

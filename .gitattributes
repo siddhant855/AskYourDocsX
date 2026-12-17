@@ -1,0 +1,4 @@
+# Benchmark input bytes are hashed. Preserve their original line endings on checkout.
+benchmarks/documents/*.csv -text whitespace=cr-at-eol
+benchmarks/documents/*.md text eol=lf
+benchmarks/questions.json text eol=lf

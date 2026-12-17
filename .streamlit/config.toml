@@ -1,0 +1,11 @@
+[server]
+headless = true
+maxUploadSize = 10
+disconnectedSessionTTL = 120
+fileWatcherType = "none"
+[browser]
+gatherUsageStats = false
+[client]
+showErrorDetails = "none"
+[theme]
+primaryColor = "#087F72"

@@ -1,45 +1,78 @@
-import sys
-import os 
+"""AskYourDocsX Streamlit entry point."""
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+import logging
+import os
 
 import streamlit as st
-from core.rag_pipeline import process_file, ask_question
-from tempfile import NamedTemporaryFile
+from dotenv import load_dotenv
 
-st.set_page_config(page_title="AskYourDocs RAG Q&A System", layout="centered")
+from core.config import ROOT, Config, Problem
+from core.session_manager import Session
+from ui.components import chat, compare
+from ui.dashboard import dashboard
+from ui.sidebar import controls, reset_widgets
 
-st.title("AskYourDocs")
-st.write("Upload documents and ask questions using an AI-powered RAG system...")
+st.set_page_config(page_title="AskYourDocsX", page_icon=":material/library_books:", layout="wide")
+st.html("""<style>
+.block-container{max-width:1120px;padding-top:3.8rem;padding-bottom:4rem}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.65rem}
+h1,h2,h3{letter-spacing:-.035em}
+.passage{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid #30988a;padding:.6rem 1rem;margin:.3rem 0 1rem;background:#3ba5940c;line-height:1.65}
+mark{background:#ffe695;color:#242d37;border-radius:3px}
+@media(max-width:700px){.block-container{padding:3.6rem 1rem 5rem}}
+</style>""")
 
-uploaded_files = st.file_uploader(
-    "Upload Your Documents(PDF/DOCX/TXT)",
-    type=["pdf", "docx", "txt"],
-    accept_multiple_files=True
-)
 
-if uploaded_files:
-    with st.spinner("PROCESSING...."):
-        file_paths = []
+def secret() -> str:
+    key = os.getenv("GROQ_API_KEY", "")
+    if key:
+        return key
+    try:
+        return str(st.secrets.get("GROQ_API_KEY", ""))
+    except FileNotFoundError:
+        return ""
 
-        for file in uploaded_files:
-            filename, ext = os.path.splitext(file.name)
-            with NamedTemporaryFile(delete=False, suffix=ext) as tmp:
-                tmp.write(file.read())
-                file_paths.append(tmp.name)
 
-        
-        process_file(file_paths)
-    st.success("Document Processed!!!")
+@st.fragment(run_every=60)
+def expire(session: Session):
+    if session.expire():
+        reset_widgets()
 
-question = st.text_input("Ask a question for the uploaded documents: ")
 
-if st.button("Ask"):
-    if not question:
-        st.warning("Please enter a question.")
+def main():
+    load_dotenv(ROOT / ".env")
+    key = secret()
+    state = st.session_state
+    if "workspace" not in state:
+        state.workspace = Session(Config.load())
+        state.epoch = 0
+    session = state.workspace
+    expire(session)
+    view = st.segmented_control(
+        "Workspace",
+        ["Chat", "Compare", "Evaluation"],
+        default="Chat",
+        selection_mode="single",
+        label_visibility="collapsed",
+    )
+    if view == "Evaluation":
+        dashboard()
+        return
+    evidence, rewrite = controls(session, bool(key))
+    if notice := state.pop("notice", None):
+        st.success(notice)
+    if view == "Compare":
+        compare(session)
     else:
-        with st.spinner("Thinking"):
-            answer = ask_question(question)
+        chat(session, key, evidence, rewrite)
 
-        st.subheader("Answer")
-        st.write(answer)
+
+try:
+    main()
+except Problem as err:
+    st.error(str(err))
+except Exception as err:
+    logging.getLogger("askyourdocsx").error(
+        "workspace_error", extra={"error_type": type(err).__name__}
+    )
+    st.error("Operation failed. Check your settings and retry with a smaller document.")

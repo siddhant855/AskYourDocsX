@@ -1,45 +1,54 @@
-   
-# Environment & Secrets
-
 .env
 .env.*
-
-
-# Python Virtual Environments
-
+!.env.example
 askyourdocs/
 .venv/
 venv/
 env/
-
-
-# Python Cache & Compiled Files
-
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-
-# Streamlit
-
-.streamlit/
-
-
-# FAISS / Vector Stores
-
+*.py[cod]
+.streamlit/*
+!.streamlit/config.toml
 faissIndex/
 *.faiss
 *.pkl
-
-
-# OS / Editor Files
-
-.DS_Store
-Thumbs.db
-
-# Logs & Temp Files
-
+*.pickle
 *.log
 tmp/
 temp/
+uploads/
+models/
+.cache/
+private/
+results/
+.coverage*
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+
+results/
+*.zip
+*.log
+
+.streamlit/secrets.toml
+
+*.faiss
+*.pkl
+*.safetensors
+
+.coverage
+htmlcov/

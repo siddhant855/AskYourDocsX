@@ -1,163 +1,188 @@
+# AskYourDocsX
 
----
-## 💼 Portfolio Project Overview
+**Hybrid Retrieval-Augmented Generation for multi-document question answering**
 
-**AskYourDocs** is a comprehensive portfolio project demonstrating my ability to design, build, and deploy production-ready AI applications using modern LLM and RAG (Retrieval-Augmented Generation) architectures.
+AskYourDocsX is a Python and Streamlit application that enables users to query documents in natural language and receive evidence-linked answers. It combines semantic search, keyword retrieval, rank fusion and neural reranking with Groq-hosted language model inference.
 
-The project focuses on transforming unstructured documents into an interactive knowledge base that can be queried using natural language.
+The project extends an initial document-chat application into a modular, benchmark-driven RAG system, with an emphasis on retrieval quality, reproducibility and transparent evaluation.
 
----
+## Highlights
 
-### 🎯 Project Goals
+- **95.1% Recall@5** on the held-out synthetic retrieval benchmark.
+- **8.1% relative recall improvement** over BM25 (7.1 percentage points, using rounded scores).
+- **100 benchmark questions** across nine documents, with 320 held-out question-method evaluations.
+- Four retrieval strategies evaluated under a common experimental setup.
+- Live Groq integration test passed on Windows.
 
-This project was built to showcase:
+## Features
 
-1. **RAG Architecture Mastery**  
-   End-to-end implementation of Retrieval-Augmented Generation from document ingestion to answer generation.
+- Multi-document ingestion: PDF, DOCX, TXT, Markdown, CSV and XLSX.
+- Optional OCR for scanned PDFs and PNG/JPEG images (requires Tesseract).
+- Fixed-size, recursive and semantic chunking strategies.
+- FAISS dense retrieval with BGE or MiniLM embeddings.
+- BM25 lexical retrieval and weighted Reciprocal Rank Fusion (RRF).
+- Optional cross-encoder reranking of candidate passages.
+- Context budgeting, conversational question processing and source citations.
+- Citation validation and abstention when sufficient evidence is unavailable.
+- Session-scoped document indexes, duplicate detection and upload limits.
+- Comparative retrieval experiments and exportable evaluation reports.
 
-2. **LLM Integration**  
-   Practical experience integrating high-performance LLM APIs for real-time inference.
+## Architecture
 
-3. **Production Deployment**  
-   Deploying an AI application to cloud infrastructure with proper environment and dependency management.
+```mermaid
+flowchart TD
+    A[Document uploads] --> B[Text extraction and optional OCR]
+    B --> C[Chunking and source metadata]
+    C --> D[Embedding model and FAISS]
+    C --> E[BM25 index]
+    Q[User question] --> P[Query processing]
+    P --> D
+    P --> E
+    D --> F[Weighted reciprocal rank fusion]
+    E --> F
+    F --> G[Optional cross-encoder reranking]
+    G --> H[Top-k evidence and context budget]
+    H --> I[Groq LLM]
+    I --> J[Citation validation and answer]
+```
 
-4. **Full-Stack AI Development**  
-   Designing both backend AI pipelines and an intuitive frontend user experience.
+Dense-only and BM25-only modes bypass fusion and reranking. Hybrid mode bypasses the cross-encoder.
 
-5. **Clean Code & Engineering Practices**  
-   Modular, readable, and maintainable code with clear separation of concerns.
+### Retrieval strategies
 
----
+| Strategy | Description |
+|---|---|
+| Dense | Semantic similarity search over FAISS embeddings |
+| BM25 | Lexical relevance using term frequencies and document statistics |
+| Hybrid | Weighted fusion of dense and sparse rankings |
+| Hybrid + reranking | Cross-encoder relevance scoring over fused candidates |
 
-### 🛠️ Technical Skills Demonstrated
+Weighted reciprocal rank fusion combines rankings using the score `sum(weight / (constant + rank))`, with contributions from lists containing the candidate. This avoids requiring dense and lexical scores to share the same scale.
 
-#### AI / ML Technologies
-- **Large Language Models (LLMs)**: Integrated Groq LLM API for fast, low-latency inference  
-- **Vector Databases**: Implemented FAISS for efficient semantic similarity search  
-- **Embeddings**: Used HuggingFace sentence-transformers for document vectorization  
-- **RAG Pipeline**: Designed a complete retrieval-augmented generation workflow  
+## Technology stack
 
-#### Software Engineering
-- **Python Development**: Modular, well-structured Python codebase  
-- **Framework Integration**: LangChain used for orchestration of document loading, retrieval, and generation  
-- **Document Processing**: Robust multi-format parsing (PDF, DOCX, TXT)  
-- **UI / UX**: Built a clean, responsive Streamlit interface for document upload and Q&A  
+| Layer | Technology |
+|---|---|
+| Language and interface | Python 3.11, Streamlit |
+| Embeddings | BAAI/bge-small-en-v1.5, all-MiniLM-L6-v2 |
+| Vector search | FAISS |
+| Sparse retrieval | BM25 |
+| Reranker | cross-encoder/ms-marco-MiniLM-L-6-v2 |
+| Generation | Groq API, configurable model (default: openai/gpt-oss-20b) |
+| Model runtime | Sentence Transformers, Transformers, PyTorch |
+| Document processing | PyMuPDF, python-docx, openpyxl, Tesseract OCR |
+| Evaluation and visualization | NumPy, pandas, Plotly, pytest |
 
-#### DevOps & Deployment
-- **Cloud Deployment**: Deployed as a live demo on Hugging Face Spaces  
-- **Environment Management**: Secure use of environment variables for API keys  
-- **Dependency Management**: Explicit versioned dependencies via `requirements.txt`  
-- **Version Control**: Git best practices with clean commit history and `.gitignore` hygiene  
+## Benchmark results
 
-#### System Design
-- **Chunking Strategy**: Recursive character-based splitting (500 characters, 100 overlap) for optimal retrieval  
-- **Performance Awareness**: Designed to minimize recomputation and unnecessary model loading  
-- **Error Handling**: Clear user feedback for invalid input and processing errors  
-- **Scalability Mindset**: Architecture structured to support future extensions and higher usage  
+The benchmark uses nine fictional documents containing 64 labelled passages or rows. The 100 questions cover factual, numerical, multi-document, table, paraphrased, multi-hop, ambiguous and unanswerable queries. Twenty questions are reserved for development and 80 for held-out testing.
 
----
+### Held-out retrieval performance
 
-### 📊 Key Technical Decisions
+| Retrieval method | Recall@5 | MRR@5 | nDCG@5 | Median latency | p95 latency |
+|---|---:|---:|---:|---:|---:|
+| Dense (FAISS) | 94.2% | **0.921** | **0.906** | 28.29 ms | 36.73 ms |
+| BM25 | 88.0% | 0.892 | 0.863 | **0.11 ms** | **0.29 ms** |
+| Hybrid (RRF) | 94.9% | 0.904 | 0.902 | 28.33 ms | 37.92 ms |
+| Hybrid + reranking | **95.1%** | 0.914 | 0.904 | 186.96 ms | 244.97 ms |
 
-| Decision | Rationale |
-|--------|-----------|
-| **Groq LLM** | Selected for extremely fast inference compared to traditional LLM providers |
-| **FAISS Vector Store** | Lightweight, efficient semantic search without external DB dependencies |
-| **Streamlit UI** | Rapid development with Python-native UI framework |
-| **LangChain** | Industry-standard orchestration for RAG workflows |
-| **Sentence-Transformers** | Open-source embeddings with strong semantic performance |
+All four methods completed the retrieval-only experiment without reported errors. Rank metrics exclude eight unanswerable test questions, leaving 72 scored questions per method. Timings are retrieval-only, include first use within the process, and were measured on Linux with CPU inference and two configured threads. They are not end-to-end LLM response times.
 
----
+### Findings
 
-### 🔬 Implementation Highlights
+- Hybrid retrieval improves recall over BM25 while retaining latency close to dense search.
+- Reranking achieves the highest observed recall, at additional computational cost.
+- Dense retrieval achieves the highest MRR and nDCG in this experiment.
+- The paired bootstrap interval for reranking minus dense Recall@5 includes zero (difference +0.009; 95% interval [-0.009, 0.035]). A reliable improvement over dense retrieval has not been established.
 
-#### 1. Document Processing Pipeline
-Upload → Parse → Chunk → Embed → Store → Retrieve → Generate
+### Reproducibility and limitations
 
+The corpus and reference questions are synthetic. Development and test questions are disjoint but share the same document collection. Results therefore measure question generalization on a known corpus, not performance on unseen organizations or document layouts. No independent human annotation was performed.
 
-- Supports multiple document formats in a single session (PDF, DOCX, TXT)  
-- Uses recursive text splitting to preserve semantic coherence across chunks  
-- Maintains document context to improve answer accuracy  
+Measured results, raw rankings, configuration, source hashes and latency reports are included in [benchmarks/runs/test](benchmarks/runs/test/). See [benchmark documentation](benchmarks/README.md) for dataset details.
 
----
+## Getting started
 
-#### 2. Semantic Search & Retrieval
-- Dense vector embeddings generated using HuggingFace sentence-transformers  
-- FAISS index enables fast similarity search over document chunks  
-- Retrieves top-K most relevant chunks (K = 3) for each query  
+### Windows (PowerShell)
 
----
+```powershell
+git clone https://github.com/siddhant855/AskYourDocsX.git
+cd AskYourDocsX
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r locks/windows-py311.txt
+Copy-Item .env.example .env
+notepad .env
+```
 
-#### 3. Response Generation (Portfolio Configuration)
-- Uses a **server-managed API key** for LLM inference  
-- All API calls are executed securely on the backend; the key is never exposed to users  
-- Custom prompt ensures answers are grounded strictly in retrieved context  
-- Designed as a **rate-limited demo** suitable for portfolio review and recruiter evaluation  
+Obtain an API key from [Groq Console](https://console.groq.com/keys) and set it inside `.env`:
 
-> ⚠️ This project intentionally uses a shared, server-side API key for demonstration purposes.  
-> The architecture can be easily extended to a Bring-Your-Own-Key (BYOK) or hybrid model if required in a production environment.
+```dotenv
+GROQ_API_KEY=your_api_key_here
+```
 
----
+Never commit the `.env` file or real credentials. The first run downloads the configured Hugging Face models. On slow connections, preload the exact pinned models:
 
-### 📈 Performance Characteristics
+```powershell
+python -c "from core.embeddings import resource; from core.config import BGE; resource(BGE, 'cpu')"
+python -c "from core.embeddings import resource; from core.config import CROSS; resource(CROSS, 'cpu')"
+```
 
-- **Typical Response Time**: ~3–5 seconds for standard queries  
-- **Supported Input**: Multiple documents per session  
-- **Retrieval Speed**: Sub-second FAISS similarity search  
-- **Deployment Target**: CPU-based cloud environment (Hugging Face Spaces)  
+Launch the Streamlit application using its entry-point script (for example, `streamlit run app.py` if the entry point is `app.py`). Upload documents, process them, select a retrieval mode and ask a question.
 
----
+## Run the evaluation
 
-### 🎓 Learning Outcomes
+Retrieval-only evaluation does not require a Groq API key.
 
-Through this project, I gained hands-on experience with:
+```bash
+python -m evaluation.evaluate --mode all --split dev --retrieval-only
+python -m evaluation.evaluate --mode all --split test --retrieval-only
+```
 
-- ✅ Designing and implementing RAG pipelines  
-- ✅ Vector embeddings and semantic search  
-- ✅ Integrating and prompting LLM APIs  
-- ✅ Deploying AI applications to the cloud  
-- ✅ Managing secrets and environment variables securely  
-- ✅ Building user-friendly interfaces for AI systems  
+To evaluate live answer generation with a configured API key:
 
----
+```bash
+python -m evaluation.evaluate --mode all --split dev --generate
+```
 
-### 🚀 Future Enhancements
+Results are written to `results/dev/` or `results/test/` by default. Use `--output` to preserve separate runs. Live generation can consume API quota or incur charges. Inspect failures before running the larger held-out generation experiment.
 
-Planned improvements to extend functionality and demonstrate additional skills:
+## Testing
 
-- [ ] Conversational memory for multi-turn Q&A  
-- [ ] Advanced chunking strategies (semantic / adaptive chunking)  
-- [ ] Metadata-aware retrieval and source attribution  
-- [ ] REST API for programmatic access  
-- [ ] Authentication and per-user usage limits  
-- [ ] Dockerized deployment  
-- [ ] Automated testing and CI/CD pipeline  
+```bash
+python -m pytest -m "not live"
+python -m pytest -m live -rs -v
+```
 
----
+The live test requires a valid Groq API key available to the process. In PowerShell, it can be loaded from `.env` without printing it:
 
-### ⚠️ Demo Usage Note
+```powershell
+$env:GROQ_API_KEY = python -c "from dotenv import dotenv_values; print(dotenv_values('.env').get('GROQ_API_KEY') or '')"
+```
 
-This is a **portfolio demonstration project**.
+## Project structure
 
-The live deployment uses a **shared, rate-limited API key** managed securely on the server side.  
-Users are not required to provide their own API keys.
+```text
+AskYourDocsX/
+├── core/          # Ingestion, chunking, retrieval, fusion, generation and sessions
+├── evaluation/    # Benchmark runner, metrics and comparative reports
+├── benchmarks/    # Synthetic corpus, reference questions and measured runs
+├── tests/         # Automated tests
+├── locks/         # Pinned dependencies
+├── docs/          # Project and evaluation documentation
+└── .env.example   # Configuration template without credentials
+```
 
-For extended usage or production deployment:
-1. Clone this repository  
-2. Configure your own API key via environment variables  
-3. Deploy to your preferred platform  
+## Current limitations and roadmap
 
+- Live generation has been tested, but development runs encountered false abstentions and API quota failures.
+- Existing generation scores are proxies; validated semantic answer accuracy and claim-level hallucination reduction are not yet established.
+- Improve evidence handling, numerical reasoning evaluation and citation entailment checks.
+- Add rate-limit-aware pacing, incremental result persistence and resumable evaluation.
+- Complete the held-out generation benchmark and report correctness, groundedness, coverage, latency and cost.
 
----
+## Privacy
 
-## 📫 Connect With Me
+Document indexes are session-scoped. When generation is enabled, selected document passages and questions are sent to Groq for inference. Do not upload confidential documents unless authorized to share them with the inference provider. Keep credentials, private uploads and generated private indexes out of version control.
 
-I'm actively seeking opportunities in **AI/ML Engineering**, **LLM Applications**, and **Full-Stack AI Development**.
-
-- **LinkedIn**: linkedin.com/in/siddhant-thete
-- **Email**: siddhant.v.thete855@gmail.com
-
-**Interested in discussing this project or potential opportunities?** Feel free to reach out!
-
----
 

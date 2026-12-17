@@ -1,0 +1,17 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["models: real local transformer weights", "live: opt-in external inference", "ocr: Tesseract binary required"]
+addopts = "-m 'not live and not models and not ocr'"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","UP","B"]
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = true
+warn_unused_ignores = true
+files = ["core","evaluation","ui","app.py","scripts"]

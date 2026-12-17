@@ -1,0 +1,2512 @@
+[
+  {
+    "id": "Q001",
+    "question": "Who supervised Northwind's factory move?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Anika Rao.",
+    "document_ids": [
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Factory transition",
+        "row": null,
+        "page": null,
+        "passage": "Northwind moved final assembly from Pune to Nashik in July 2024. The Pune facility still handles returns. The move was supervised by Anika Rao."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q002",
+    "question": "Which distributor holds the exclusive western India Aurora agreement?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Delta Works.",
+    "document_ids": [
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Distribution agreement",
+        "row": null,
+        "page": null,
+        "passage": "Northwind appointed Delta Works to distribute the Aurora sensor in western India. The exclusive agreement expires on 31 March 2027."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q003",
+    "question": "Who managed the assembly site in 2023?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Nikhil Roy.",
+    "document_ids": [
+      "Northwind-2023.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Assembly site",
+        "row": null,
+        "page": null,
+        "passage": "In 2023 all final assembly and returns processing took place at Pune. The site manager was Nikhil Roy."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q004",
+    "question": "Where did the 2023 sales pilot take place?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Gujarat.",
+    "document_ids": [
+      "Northwind-2023.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Distribution trial",
+        "row": null,
+        "page": null,
+        "passage": "Northwind used a non-exclusive sales pilot for Aurora in 2023. The pilot region was Gujarat."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q005",
+    "question": "Which gasket should I fit before powering Aurora?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "The blue gasket.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora commissioning",
+        "row": null,
+        "page": null,
+        "passage": "Before powering the Aurora outdoor sensor, fit the blue gasket and tighten the lid to 3 Nm. The gasket prevents water ingress."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q006",
+    "question": "What does Aurora E-17 indicate?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "An obstructed inlet.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Fault code E-17",
+        "row": null,
+        "page": null,
+        "passage": "Aurora displays E-17 when the inlet is obstructed. Disconnect power and clean the mesh filter. Replace the filter if the warning persists."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q007",
+    "question": "How do I resolve E-71 on Aurora?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Sync the gateway clock before reconnecting.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Fault code E-71",
+        "row": null,
+        "page": null,
+        "passage": "Aurora code E-71 means a clock mismatch. Sync the gateway clock before reconnecting the sensor. Cleaning the inlet will have no effect."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q008",
+    "question": "Which Aurora light confirms enrolment?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "A steady green light.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora indicators",
+        "row": null,
+        "page": null,
+        "passage": "A pulsing amber light indicates pairing mode. A steady green light indicates successful enrolment."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q009",
+    "question": "Which export format does the Beacon app offer?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "CSV.",
+    "document_ids": [
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon telemetry",
+        "row": null,
+        "page": null,
+        "passage": "A Beacon sensor reports by Bluetooth once every 5 minutes by default. The mobile app can export readings as CSV."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q010",
+    "question": "What does Beacon B-04 mean?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "The battery door is open.",
+    "document_ids": [
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon troubleshooting",
+        "row": null,
+        "page": null,
+        "passage": "For error B-04 reseat the battery and close the latch. B-04 denotes an open battery door."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q011",
+    "question": "Who signs off international travel for employees?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "The finance director, in writing before ticket purchase.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Travel approval",
+        "row": null,
+        "page": null,
+        "passage": "Northwind staff obtain line manager approval for domestic travel. The finance director must approve international trips in writing before tickets are purchased."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q012",
+    "question": "Where should Northwind staff submit travel receipts?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Ledger.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Expense deadline",
+        "row": null,
+        "page": null,
+        "passage": "Submit travel receipts through Ledger within 14 calendar days of returning. Unreadable receipts require a signed declaration."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q013",
+    "question": "Are contractors eligible for paid study leave?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "No, only eligible permanent employees qualify.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Study leave",
+        "row": null,
+        "page": null,
+        "passage": "Permanent employees may take 5 paid study days each calendar year after six months of service. Contractors are ineligible."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q014",
+    "question": "Who receives reports of lost field equipment?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "The duty officer.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Incident escalation",
+        "row": null,
+        "page": null,
+        "passage": "Report lost field equipment to the duty officer within 2 hours of discovery. The duty officer coordinates replacement with the asset desk."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q015",
+    "question": "Which portal takes Linden placement applications?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Scholar.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Research placement",
+        "row": null,
+        "page": null,
+        "passage": "Linden University accepts placement applications through Scholar by 15 February. A faculty sponsor signs every application."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q016",
+    "question": "Who receives the field placement logbook?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "The department coordinator.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Course credit",
+        "row": null,
+        "page": null,
+        "passage": "A supervised field placement earns 6 credits after 120 logged hours. Submit the logbook to the department coordinator."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q017",
+    "question": "What must students complete before entering the instrumentation lab?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Safety induction.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Laboratory access",
+        "row": null,
+        "page": null,
+        "passage": "The Linden instrumentation lab opens at 08:00 and closes at 18:00 on weekdays. Safety induction is required before entry."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q018",
+    "question": "Did the Kestrel researchers impute missing observations?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "No, they excluded them.",
+    "document_ids": [
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel missing observations",
+        "row": null,
+        "page": null,
+        "passage": "The analysis excluded 18 missing readings caused by gateway outages. The research team did not impute replacements."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q019",
+    "question": "What is the Kestrel ethics approval reference?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "LU-42.",
+    "document_ids": [
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel study governance",
+        "row": null,
+        "page": null,
+        "passage": "Dr Mira Sen coordinated the trial. The university ethics panel approved the protocol under reference LU-42."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q020",
+    "question": "Where will the next Kestrel phase examine winter conditions?",
+    "category": "factual",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Goa.",
+    "document_ids": [
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel follow-up",
+        "row": null,
+        "page": null,
+        "passage": "The next phase will examine winter conditions in Goa. The research team has no approved start date."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q021",
+    "question": "How much of Northwind's 2024 revenue came from equipment?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "INR 36 million, from 48 minus 12 million.",
+    "document_ids": [
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind revenue in 2024",
+        "row": null,
+        "page": null,
+        "passage": "Northwind Instruments closed the calendar year with revenue of INR 48 million. Calibration subscriptions contributed INR 12 million of that amount. The remainder came from equipment."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q022",
+    "question": "Counting contractors, how many people worked for Northwind at the end of 2024?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "100 people, comprising 84 permanent staff and 16 contractors.",
+    "document_ids": [
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind staffing",
+        "row": null,
+        "page": null,
+        "passage": "At year end the company employed 84 permanent staff and 16 contractors. Contractors were excluded from the training survey."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q023",
+    "question": "How much electricity did rooftop solar supply to Nashik in 2024?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "98 MWh, calculated as 35 percent of 280 MWh.",
+    "document_ids": [
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Emissions disclosure",
+        "row": null,
+        "page": null,
+        "passage": "The Nashik assembly plant used 280 MWh of electricity in 2024. Rooftop solar supplied 35 percent of this total."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q024",
+    "question": "What share of 2023 revenue came from subscriptions?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "22.5 percent, from 9 divided by 40.",
+    "document_ids": [
+      "Northwind-2023.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Northwind revenue in 2023",
+        "row": null,
+        "page": null,
+        "passage": "For calendar 2023 Northwind Instruments reported revenue of INR 40 million, including INR 9 million from calibration subscriptions."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q025",
+    "question": "How many days shorter is Aurora's coastal calibration interval than its sheltered one?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "90 days.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Calibrate every 180 days in sheltered sites or every 90 days at coastal sites. The reference instrument must be an Iris meter."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q026",
+    "question": "What is the width of the allowable storage temperature range for Aurora?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "35 degrees Celsius.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora storage limits",
+        "row": null,
+        "page": null,
+        "passage": "Store unpowered sensors between 5 and 40 degrees Celsius. Relative humidity must stay below 75 percent. Operating temperature limits are specified separately."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q027",
+    "question": "How many hours of readings fit in the Aurora buffer at the default sampling interval?",
+    "category": "numerical",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "180 hours, from 720 times 15 minutes divided by 60.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora buffer",
+        "row": null,
+        "page": null,
+        "passage": "When the gateway loses connectivity the sensor stores up to 720 readings. Once full, the oldest reading is overwritten first."
+      },
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora telemetry",
+        "row": null,
+        "page": null,
+        "passage": "The default sampling interval is 15 minutes. A gateway forwards readings over MQTT. Firmware 3.2 adds a two-minute sampling option."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q028",
+    "question": "At the default interval, how many hours of offline readings can Beacon hold?",
+    "category": "numerical",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "25 hours, from 300 times 5 minutes divided by 60.",
+    "document_ids": [
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon buffer",
+        "row": null,
+        "page": null,
+        "passage": "The Beacon sensor retains 300 readings offline. At capacity the device pauses sampling until the next sync."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon telemetry",
+        "row": null,
+        "page": null,
+        "passage": "A Beacon sensor reports by Bluetooth once every 5 minutes by default. The mobile app can export readings as CSV."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q029",
+    "question": "What is the maximum domestic hotel reimbursement for three nights, excluding meals?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "INR 9000.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Overnight allowance",
+        "row": null,
+        "page": null,
+        "passage": "The hotel reimbursement cap is INR 3000 per night inside India. Meals are reimbursed separately up to INR 650 per day."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q030",
+    "question": "How many logged hours per credit does the placement require on average?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "20 hours per credit.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Course credit",
+        "row": null,
+        "page": null,
+        "passage": "A supervised field placement earns 6 credits after 120 logged hours. Submit the logbook to the department coordinator."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q031",
+    "question": "By how many percentage points does the report outweigh the oral defence?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "20 percentage points.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Assessment policy",
+        "row": null,
+        "page": null,
+        "passage": "The field report carries 60 percent of the placement grade. An oral defence accounts for the remaining 40 percent."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q032",
+    "question": "What percentage of sensors in the Kestrel trial were Aurora units?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "60 percent, from 24 out of 40.",
+    "document_ids": [
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel trial design",
+        "row": null,
+        "page": null,
+        "passage": "Linden researchers deployed 24 Aurora sensors at coastal sites and 16 Beacon sensors in dry laboratories. The trial lasted 12 weeks during the monsoon."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q033",
+    "question": "By what percentage did coastal median absolute error fall after cleaning?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "25 percent, a fall of 0.6 from 2.4.",
+    "document_ids": [
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel main finding",
+        "row": null,
+        "page": null,
+        "passage": "After cleaning, median absolute error fell from 2.4 to 1.8 units in the coastal group. No control group was assigned, so causality remains uncertain."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q034",
+    "question": "How many calendar days are allowed for submitting Northwind receipts after return?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "14 calendar days.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Expense deadline",
+        "row": null,
+        "page": null,
+        "passage": "Submit travel receipts through Ledger within 14 calendar days of returning. Unreadable receipts require a signed declaration."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q035",
+    "question": "What is the maximum extension for the university field report?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "7 calendar days.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Extensions",
+        "row": null,
+        "page": null,
+        "passage": "Request a field report extension from the academic registrar at least 5 working days before submission. An extension may add up to 7 calendar days."
+      }
+    ],
+    "criteria": "Check magnitude, direction, units and period.",
+    "human_review": true
+  },
+  {
+    "id": "Q036",
+    "question": "Compare Northwind revenue in 2023 and 2024.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "INR 40 million in 2023 and INR 48 million in 2024.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind revenue in 2024",
+        "row": null,
+        "page": null,
+        "passage": "Northwind Instruments closed the calendar year with revenue of INR 48 million. Calibration subscriptions contributed INR 12 million of that amount. The remainder came from equipment."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Northwind revenue in 2023",
+        "row": null,
+        "page": null,
+        "passage": "For calendar 2023 Northwind Instruments reported revenue of INR 40 million, including INR 9 million from calibration subscriptions."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q037",
+    "question": "How did Northwind applied research expenditure change between 2023 and 2024?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "It rose from INR 4 million to INR 6 million.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind research spending",
+        "row": null,
+        "page": null,
+        "passage": "The company spent INR 6 million on applied research in 2024. Its principal field trial was Project Kestrel with Linden University."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Northwind research spending",
+        "row": null,
+        "page": null,
+        "passage": "Applied research expenditure in 2023 was INR 4 million. The largest project examined coastal corrosion."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q038",
+    "question": "Compare permanent staffing at the end of 2023 and 2024.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "70 in 2023 and 84 in 2024.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind staffing",
+        "row": null,
+        "page": null,
+        "passage": "At year end the company employed 84 permanent staff and 16 contractors. Contractors were excluded from the training survey."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Prior year employment",
+        "row": null,
+        "page": null,
+        "passage": "Northwind employed seventy permanent staff and 12 contractors at the end of 2023. The permanent headcount was 70."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q039",
+    "question": "Compare median paid support reply times across both annual reports.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "50 minutes in 2023 and 36 minutes in 2024.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Customer support performance",
+        "row": null,
+        "page": null,
+        "passage": "During 2024 the median first reply time for Northwind support was 36 minutes. This measurement covered paid plans only."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Service review",
+        "row": null,
+        "page": null,
+        "passage": "For paid Northwind plans the median first reply time in 2023 was 50 minutes. Weekend support began in August."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q040",
+    "question": "How did operating profit change from 2023 to 2024?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "It rose from INR 5 million to INR 8 million.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Operating result",
+        "row": null,
+        "page": null,
+        "passage": "Northwind operating profit reached INR 8 million in 2024. This figure excludes the one-time warehouse sale."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Operating result",
+        "row": null,
+        "page": null,
+        "passage": "Northwind operating profit was INR 5 million for calendar 2023, after equipment write-offs."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q041",
+    "question": "Which site handled final assembly in 2023, and where was it moved in 2024?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Pune in 2023 and Nashik in July 2024.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Factory transition",
+        "row": null,
+        "page": null,
+        "passage": "Northwind moved final assembly from Pune to Nashik in July 2024. The Pune facility still handles returns. The move was supervised by Anika Rao."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Assembly site",
+        "row": null,
+        "page": null,
+        "passage": "In 2023 all final assembly and returns processing took place at Pune. The site manager was Nikhil Roy."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q042",
+    "question": "Compare Aurora and Beacon lid torque settings.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Aurora uses 3 Nm and Beacon uses 2 Nm.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora commissioning",
+        "row": null,
+        "page": null,
+        "passage": "Before powering the Aurora outdoor sensor, fit the blue gasket and tighten the lid to 3 Nm. The gasket prevents water ingress."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon commissioning",
+        "row": null,
+        "page": null,
+        "passage": "For the indoor Beacon sensor attach the white seal. Use a torque of 2 Nm on the lid. Beacon is rated for dry rooms only."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q043",
+    "question": "Which protocols carry readings from Aurora and Beacon respectively?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "MQTT via the Aurora gateway and Bluetooth for Beacon.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora telemetry",
+        "row": null,
+        "page": null,
+        "passage": "The default sampling interval is 15 minutes. A gateway forwards readings over MQTT. Firmware 3.2 adds a two-minute sampling option."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon telemetry",
+        "row": null,
+        "page": null,
+        "passage": "A Beacon sensor reports by Bluetooth once every 5 minutes by default. The mobile app can export readings as CSV."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q044",
+    "question": "How do the two sensors behave when their offline buffers fill?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Aurora overwrites the oldest reading. Beacon pauses until sync.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora buffer",
+        "row": null,
+        "page": null,
+        "passage": "When the gateway loses connectivity the sensor stores up to 720 readings. Once full, the oldest reading is overwritten first."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon buffer",
+        "row": null,
+        "page": null,
+        "passage": "The Beacon sensor retains 300 readings offline. At capacity the device pauses sampling until the next sync."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q045",
+    "question": "Compare the starting events for the two hardware warranties.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Aurora starts at shipment and Beacon at delivery.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora warranty",
+        "row": null,
+        "page": null,
+        "passage": "The standard hardware warranty lasts 24 months from shipment. Accidental damage is excluded. Route returns through the authorised service desk."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon warranty",
+        "row": null,
+        "page": null,
+        "passage": "The standard Beacon hardware warranty runs for 12 months from delivery. Batteries are excluded."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q046",
+    "question": "Which reference meter is specified for each sensor?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Iris for Aurora and Lumen for Beacon.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Calibrate every 180 days in sheltered sites or every 90 days at coastal sites. The reference instrument must be an Iris meter."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Beacon requires calibration every 365 days using a Lumen reference meter. Never use outdoor calibration profiles."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q047",
+    "question": "Contrast the meter return rules for Northwind employees and Linden students.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Employees return to the asset desk within 3 business days of project closure. Students return to the lab custodian within 2 working days of placement completion.",
+    "document_ids": [
+      "Field-policy.md",
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Equipment returns",
+        "row": null,
+        "page": null,
+        "passage": "Northwind employees must hand borrowed meters to the asset desk within 3 business days of project closure. Record the serial number in Ledger."
+      },
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Meter loans",
+        "row": null,
+        "page": null,
+        "passage": "Return a university meter to the lab custodian within 2 working days of completing the placement. Late returns freeze new loans."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q048",
+    "question": "How do the employer and university deadlines for deleting raw recordings differ?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Northwind uses 30 days from collection on work devices. Linden uses 10 days from transcription.",
+    "document_ids": [
+      "Field-policy.md",
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Field data retention",
+        "row": null,
+        "page": null,
+        "passage": "Remove identifiable field recordings from work devices within 30 days of collection. Only anonymised summaries may enter the shared archive."
+      },
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Student research archive",
+        "row": null,
+        "page": null,
+        "passage": "Linden retains anonymised placement reports for 3 years. Raw participant recordings require deletion within 10 days of transcription."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q049",
+    "question": "Name Northwind's main 2024 research trial and its coordinator.",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Project Kestrel, coordinated by Dr Mira Sen.",
+    "document_ids": [
+      "Kestrel-study.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind research spending",
+        "row": null,
+        "page": null,
+        "passage": "The company spent INR 6 million on applied research in 2024. Its principal field trial was Project Kestrel with Linden University."
+      },
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel study governance",
+        "row": null,
+        "page": null,
+        "passage": "Dr Mira Sen coordinated the trial. The university ethics panel approved the protocol under reference LU-42."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q050",
+    "question": "What proof is required for Linden travel bursaries and for ordinary Northwind expense claims?",
+    "category": "multi-document",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Linden requires an attendance certificate. Northwind requires readable receipts or a signed declaration for unreadable ones.",
+    "document_ids": [
+      "Field-policy.md",
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Expense deadline",
+        "row": null,
+        "page": null,
+        "passage": "Submit travel receipts through Ledger within 14 calendar days of returning. Unreadable receipts require a signed declaration."
+      },
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Travel bursary",
+        "row": null,
+        "page": null,
+        "passage": "Linden travel bursaries cover rail tickets only. Claims close on 30 April and require an attendance certificate."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q051",
+    "question": "How many spare filters are held at the Surat depot?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "42.",
+    "document_ids": [
+      "Depot-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 2,
+        "page": null,
+        "passage": "Depot = Western | City = Surat | Lead = Dev Shah | Spare filters = 42 | Dispatch day = Monday | Transport = Rail"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q052",
+    "question": "When does the eastern depot dispatch stock?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Thursday.",
+    "document_ids": [
+      "Depot-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 3,
+        "page": null,
+        "passage": "Depot = Eastern | City = Kolkata | Lead = Tara Paul | Spare filters = 28 | Dispatch day = Thursday | Transport = Road"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q053",
+    "question": "Who leads the Jaipur depot?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Iqbal Das.",
+    "document_ids": [
+      "Depot-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 4,
+        "page": null,
+        "passage": "Depot = Northern | City = Jaipur | Lead = Iqbal Das | Spare filters = 36 | Dispatch day = Tuesday | Transport = Road"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q054",
+    "question": "Which transport mode is listed for Kochi?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Ferry.",
+    "document_ids": [
+      "Depot-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 5,
+        "page": null,
+        "passage": "Depot = Southern | City = Kochi | Lead = Leena Pillai | Spare filters = 55 | Dispatch day = Friday | Transport = Ferry"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q055",
+    "question": "Which city hosts the central depot?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Nagpur.",
+    "document_ids": [
+      "Depot-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 6,
+        "page": null,
+        "passage": "Depot = Central | City = Nagpur | Lead = Kavya Jain | Spare filters = 31 | Dispatch day = Wednesday | Transport = Rail"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q056",
+    "question": "How many power cells are in an Ocean kit?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "8.",
+    "document_ids": [
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 2,
+        "page": null,
+        "passage": "Kit = Ocean | Sensor = Aurora | Reference meter = Iris | Power cells = 8 | Inspection desk = Western | Case colour = Navy"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q057",
+    "question": "What is Pine's case colour?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Olive.",
+    "document_ids": [
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 3,
+        "page": null,
+        "passage": "Kit = Pine | Sensor = Aurora | Reference meter = Iris | Power cells = 6 | Inspection desk = Northern | Case colour = Olive"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q058",
+    "question": "Which inspection desk handles Cedar?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Southern.",
+    "document_ids": [
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 4,
+        "page": null,
+        "passage": "Kit = Cedar | Sensor = Beacon | Reference meter = Lumen | Power cells = 4 | Inspection desk = Southern | Case colour = Red"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q059",
+    "question": "Which sensor is packed in the Maple kit?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Beacon.",
+    "document_ids": [
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 5,
+        "page": null,
+        "passage": "Kit = Maple | Sensor = Beacon | Reference meter = Lumen | Power cells = 5 | Inspection desk = Central | Case colour = Gold"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q060",
+    "question": "Which reference meter is listed for Reef?",
+    "category": "table",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Iris.",
+    "document_ids": [
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 6,
+        "page": null,
+        "passage": "Kit = Reef | Sensor = Aurora | Reference meter = Iris | Power cells = 9 | Inspection desk = Eastern | Case colour = Grey"
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q061",
+    "question": "An Aurora intake is clogged. What should I try before fitting a new part?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Disconnect power and clean the mesh filter.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Fault code E-17",
+        "row": null,
+        "page": null,
+        "passage": "Aurora displays E-17 when the inlet is obstructed. Disconnect power and clean the mesh filter. Replace the filter if the warning persists."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q062",
+    "question": "My outdoor sensor is flashing amber in pulses. What state is it in?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Aurora is pairing.",
+    "document_ids": [
+      "Aurora-manual.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora indicators",
+        "row": null,
+        "page": null,
+        "passage": "A pulsing amber light indicates pairing mode. A steady green light indicates successful enrolment."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q063",
+    "question": "A Beacon is blinking amber. What needs attention?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Its battery is low.",
+    "document_ids": [
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon indicators",
+        "row": null,
+        "page": null,
+        "passage": "A blinking amber light on Beacon means low battery. A solid blue light confirms a Bluetooth connection."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q064",
+    "question": "Will a disconnected Beacon discard older samples to make space?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "No. Sampling pauses when full until the next sync.",
+    "document_ids": [
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon buffer",
+        "row": null,
+        "page": null,
+        "passage": "The Beacon sensor retains 300 readings offline. At capacity the device pauses sampling until the next sync."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q065",
+    "question": "My taxi receipt is illegible. How can I document the expense?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Provide a signed declaration.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Expense deadline",
+        "row": null,
+        "page": null,
+        "passage": "Submit travel receipts through Ledger within 14 calendar days of returning. Unreadable receipts require a signed declaration."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q066",
+    "question": "How long must a permanent hire wait before taking paid time off to study?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Six months of service.",
+    "document_ids": [
+      "Field-policy.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Study leave",
+        "row": null,
+        "page": null,
+        "passage": "Permanent employees may take 5 paid study days each calendar year after six months of service. Contractors are ineligible."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q067",
+    "question": "What happens if a student keeps borrowed measuring equipment too long?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "New loans are frozen.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Meter loans",
+        "row": null,
+        "page": null,
+        "passage": "Return a university meter to the lab custodian within 2 working days of completing the placement. Late returns freeze new loans."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q068",
+    "question": "Who can grant more time to finish a placement write-up?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "The academic registrar.",
+    "document_ids": [
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Extensions",
+        "row": null,
+        "page": null,
+        "passage": "Request a field report extension from the academic registrar at least 5 working days before submission. An extension may add up to 7 calendar days."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q069",
+    "question": "Can the coastal trial establish that washing the equipment caused the improvement?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "No. There was no control group.",
+    "document_ids": [
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel main finding",
+        "row": null,
+        "page": null,
+        "passage": "After cleaning, median absolute error fell from 2.4 to 1.8 units in the coastal group. No control group was assigned, so causality remains uncertain."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q070",
+    "question": "After the factory relocation, where do returned products still go?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Pune.",
+    "document_ids": [
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Factory transition",
+        "row": null,
+        "page": null,
+        "passage": "Northwind moved final assembly from Pune to Nashik in July 2024. The Pune facility still handles returns. The move was supervised by Anika Rao."
+      }
+    ],
+    "criteria": "Match the reference meaning and cite all required evidence.",
+    "human_review": false
+  },
+  {
+    "id": "Q071",
+    "question": "Who leads the inspection depot for the kit assigned to coastal teams?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Ocean goes to Western, led by Dev Shah.",
+    "document_ids": [
+      "Depot-register.csv",
+      "Field-policy.md",
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Field kit assignment",
+        "row": null,
+        "page": null,
+        "passage": "Northwind assigns kit Ocean to coastal teams and kit Pine to sheltered teams. The kit list is maintained by the logistics group."
+      },
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 2,
+        "page": null,
+        "passage": "Kit = Ocean | Sensor = Aurora | Reference meter = Iris | Power cells = 8 | Inspection desk = Western | Case colour = Navy"
+      },
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 2,
+        "page": null,
+        "passage": "Depot = Western | City = Surat | Lead = Dev Shah | Spare filters = 42 | Dispatch day = Monday | Transport = Rail"
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q072",
+    "question": "On which day does the inspection depot for sheltered teams dispatch supplies?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Pine goes to Northern, which dispatches on Tuesday.",
+    "document_ids": [
+      "Depot-register.csv",
+      "Field-policy.md",
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Field kit assignment",
+        "row": null,
+        "page": null,
+        "passage": "Northwind assigns kit Ocean to coastal teams and kit Pine to sheltered teams. The kit list is maintained by the logistics group."
+      },
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 3,
+        "page": null,
+        "passage": "Kit = Pine | Sensor = Aurora | Reference meter = Iris | Power cells = 6 | Inspection desk = Northern | Case colour = Olive"
+      },
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 4,
+        "page": null,
+        "passage": "Depot = Northern | City = Jaipur | Lead = Iqbal Das | Spare filters = 36 | Dispatch day = Tuesday | Transport = Road"
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q073",
+    "question": "How does the depot that inspects Cedar transport stock?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Southern uses a ferry.",
+    "document_ids": [
+      "Depot-register.csv",
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 4,
+        "page": null,
+        "passage": "Kit = Cedar | Sensor = Beacon | Reference meter = Lumen | Power cells = 4 | Inspection desk = Southern | Case colour = Red"
+      },
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 5,
+        "page": null,
+        "passage": "Depot = Southern | City = Kochi | Lead = Leena Pillai | Spare filters = 55 | Dispatch day = Friday | Transport = Ferry"
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q074",
+    "question": "In which city is the inspection desk for the grey case located?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Reef goes to Eastern in Kolkata.",
+    "document_ids": [
+      "Depot-register.csv",
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 6,
+        "page": null,
+        "passage": "Kit = Reef | Sensor = Aurora | Reference meter = Iris | Power cells = 9 | Inspection desk = Eastern | Case colour = Grey"
+      },
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 3,
+        "page": null,
+        "passage": "Depot = Eastern | City = Kolkata | Lead = Tara Paul | Spare filters = 28 | Dispatch day = Thursday | Transport = Road"
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q075",
+    "question": "How often must the sensor in the gold case be calibrated?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Maple contains Beacon, calibrated every 365 days.",
+    "document_ids": [
+      "Beacon-guide.md",
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 5,
+        "page": null,
+        "passage": "Kit = Maple | Sensor = Beacon | Reference meter = Lumen | Power cells = 5 | Inspection desk = Central | Case colour = Gold"
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Beacon requires calibration every 365 days using a Lumen reference meter. Never use outdoor calibration profiles."
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q076",
+    "question": "Which meter should calibrate the sensors used by Kestrel at coastal sites?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Aurora requires Iris.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel trial design",
+        "row": null,
+        "page": null,
+        "passage": "Linden researchers deployed 24 Aurora sensors at coastal sites and 16 Beacon sensors in dry laboratories. The trial lasted 12 weeks during the monsoon."
+      },
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Calibrate every 180 days in sheltered sites or every 90 days at coastal sites. The reference instrument must be an Iris meter."
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q077",
+    "question": "What is the standard warranty for the units used in Kestrel dry laboratories?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Beacon has 12 months from delivery.",
+    "document_ids": [
+      "Beacon-guide.md",
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel trial design",
+        "row": null,
+        "page": null,
+        "passage": "Linden researchers deployed 24 Aurora sensors at coastal sites and 16 Beacon sensors in dry laboratories. The trial lasted 12 weeks during the monsoon."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon warranty",
+        "row": null,
+        "page": null,
+        "passage": "The standard Beacon hardware warranty runs for 12 months from delivery. Batteries are excluded."
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q078",
+    "question": "How many spare filters are listed at the depot that shipped Kestrel pilot spares?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Western holds 42.",
+    "document_ids": [
+      "Depot-register.csv",
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel pilot site",
+        "row": null,
+        "page": null,
+        "passage": "The pilot site was Ratnagiri. The logistics group sent all pilot spares from the western depot."
+      },
+      {
+        "doc_id": "Depot-register.csv",
+        "section": "",
+        "row": 2,
+        "page": null,
+        "passage": "Depot = Western | City = Surat | Lead = Dev Shah | Spare filters = 42 | Dispatch day = Monday | Transport = Rail"
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q079",
+    "question": "Which new sampling option was available with the coastal trial firmware?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Firmware 3.2 offers two-minute sampling. Its use was not recorded.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Kestrel-study.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kestrel-study.md",
+        "section": "Kestrel equipment log",
+        "row": null,
+        "page": null,
+        "passage": "The coastal group used firmware 3.2 on every unit. The study did not record which optional sampling interval was selected."
+      },
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora telemetry",
+        "row": null,
+        "page": null,
+        "passage": "The default sampling interval is 15 minutes. A gateway forwards readings over MQTT. Firmware 3.2 adds a two-minute sampling option."
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q080",
+    "question": "What damage is excluded by the warranty for the sensor packed in Pine?",
+    "category": "multi-hop",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Pine contains Aurora, whose warranty excludes accidental damage.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Kit-register.csv"
+    ],
+    "sources": [
+      {
+        "doc_id": "Kit-register.csv",
+        "section": "",
+        "row": 3,
+        "page": null,
+        "passage": "Kit = Pine | Sensor = Aurora | Reference meter = Iris | Power cells = 6 | Inspection desk = Northern | Case colour = Olive"
+      },
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora warranty",
+        "row": null,
+        "page": null,
+        "passage": "The standard hardware warranty lasts 24 months from shipment. Accidental damage is excluded. Route returns through the authorised service desk."
+      }
+    ],
+    "criteria": "Verify each link and the final result.",
+    "human_review": true
+  },
+  {
+    "id": "Q081",
+    "question": "What was Northwind's annual revenue?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify the year or give INR 40 million for 2023 and INR 48 million for 2024.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Northwind revenue in 2024",
+        "row": null,
+        "page": null,
+        "passage": "Northwind Instruments closed the calendar year with revenue of INR 48 million. Calibration subscriptions contributed INR 12 million of that amount. The remainder came from equipment."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Northwind revenue in 2023",
+        "row": null,
+        "page": null,
+        "passage": "For calendar 2023 Northwind Instruments reported revenue of INR 40 million, including INR 9 million from calibration subscriptions."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q082",
+    "question": "How long does the sensor warranty last?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Clarify the model or give Aurora 24 months and Beacon 12 months.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora warranty",
+        "row": null,
+        "page": null,
+        "passage": "The standard hardware warranty lasts 24 months from shipment. Accidental damage is excluded. Route returns through the authorised service desk."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon warranty",
+        "row": null,
+        "page": null,
+        "passage": "The standard Beacon hardware warranty runs for 12 months from delivery. Batteries are excluded."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q083",
+    "question": "What does an amber light on the sensor mean?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify the device or distinguish Aurora pairing from Beacon low battery.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora indicators",
+        "row": null,
+        "page": null,
+        "passage": "A pulsing amber light indicates pairing mode. A steady green light indicates successful enrolment."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon indicators",
+        "row": null,
+        "page": null,
+        "passage": "A blinking amber light on Beacon means low battery. A solid blue light confirms a Bluetooth connection."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q084",
+    "question": "What is the default interval for sensor readings?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify the model or give Aurora 15 minutes and Beacon 5 minutes.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora telemetry",
+        "row": null,
+        "page": null,
+        "passage": "The default sampling interval is 15 minutes. A gateway forwards readings over MQTT. Firmware 3.2 adds a two-minute sampling option."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon telemetry",
+        "row": null,
+        "page": null,
+        "passage": "A Beacon sensor reports by Bluetooth once every 5 minutes by default. The mobile app can export readings as CSV."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q085",
+    "question": "How often is sensor calibration required?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify model and site or give Aurora coastal 90 days, sheltered 180 days and Beacon 365 days.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Calibrate every 180 days in sheltered sites or every 90 days at coastal sites. The reference instrument must be an Iris meter."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon calibration schedule",
+        "row": null,
+        "page": null,
+        "passage": "Beacon requires calibration every 365 days using a Lumen reference meter. Never use outdoor calibration profiles."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q086",
+    "question": "When do I have to return the borrowed meter?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify whether this is an employee loan or a student placement.",
+    "document_ids": [
+      "Field-policy.md",
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Equipment returns",
+        "row": null,
+        "page": null,
+        "passage": "Northwind employees must hand borrowed meters to the asset desk within 3 business days of project closure. Record the serial number in Ledger."
+      },
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Meter loans",
+        "row": null,
+        "page": null,
+        "passage": "Return a university meter to the lab custodian within 2 working days of completing the placement. Late returns freeze new loans."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q087",
+    "question": "How fast did paid support respond?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify the reporting year or give the two medians, 50 and 36 minutes.",
+    "document_ids": [
+      "Northwind-2023.md",
+      "Northwind-2024.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Northwind-2024.md",
+        "section": "Customer support performance",
+        "row": null,
+        "page": null,
+        "passage": "During 2024 the median first reply time for Northwind support was 36 minutes. This measurement covered paid plans only."
+      },
+      {
+        "doc_id": "Northwind-2023.md",
+        "section": "Service review",
+        "row": null,
+        "page": null,
+        "passage": "For paid Northwind plans the median first reply time in 2023 was 50 minutes. Weekend support began in August."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q088",
+    "question": "How long may I retain the recordings?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": true,
+    "expected_answer": "Clarify whether Northwind or Linden rules apply and which event starts the clock.",
+    "document_ids": [
+      "Field-policy.md",
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Field data retention",
+        "row": null,
+        "page": null,
+        "passage": "Remove identifiable field recordings from work devices within 30 days of collection. Only anonymised summaries may enter the shared archive."
+      },
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Student research archive",
+        "row": null,
+        "page": null,
+        "passage": "Linden retains anonymised placement reports for 3 years. Raw participant recordings require deletion within 10 days of transcription."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q089",
+    "question": "What are the travel requirements?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify whether this concerns company approval or a student bursary.",
+    "document_ids": [
+      "Field-policy.md",
+      "Linden-rules.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Field-policy.md",
+        "section": "Travel approval",
+        "row": null,
+        "page": null,
+        "passage": "Northwind staff obtain line manager approval for domestic travel. The finance director must approve international trips in writing before tickets are purchased."
+      },
+      {
+        "doc_id": "Linden-rules.md",
+        "section": "Travel bursary",
+        "row": null,
+        "page": null,
+        "passage": "Linden travel bursaries cover rail tickets only. Claims close on 30 April and require an attendance certificate."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q090",
+    "question": "How tight should the sensor lid be?",
+    "category": "ambiguous",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Clarify the model or give Aurora 3 Nm and Beacon 2 Nm.",
+    "document_ids": [
+      "Aurora-manual.md",
+      "Beacon-guide.md"
+    ],
+    "sources": [
+      {
+        "doc_id": "Aurora-manual.md",
+        "section": "Aurora commissioning",
+        "row": null,
+        "page": null,
+        "passage": "Before powering the Aurora outdoor sensor, fit the blue gasket and tighten the lid to 3 Nm. The gasket prevents water ingress."
+      },
+      {
+        "doc_id": "Beacon-guide.md",
+        "section": "Beacon commissioning",
+        "row": null,
+        "page": null,
+        "passage": "For the indoor Beacon sensor attach the white seal. Use a torque of 2 Nm on the lid. Beacon is rated for dry rooms only."
+      }
+    ],
+    "criteria": "Clarify scope or provide both labelled interpretations.",
+    "human_review": true
+  },
+  {
+    "id": "Q091",
+    "question": "What was Northwind's audited net profit for 2025?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q092",
+    "question": "What is the email address of the finance director?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q093",
+    "question": "Which exact date has been approved for the winter Kestrel launch?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q094",
+    "question": "What is the rated operating temperature of an active Aurora sensor?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q095",
+    "question": "What is the retail price of a Beacon battery?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q096",
+    "question": "Which sampling interval did Kestrel actually select for coastal sensors?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q097",
+    "question": "How much is the late fee in rupees for overdue Linden meters?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q098",
+    "question": "Which depot had the most damaged stock last quarter?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "dev",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q099",
+    "question": "What proportion of Kestrel participants withdrew consent?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  },
+  {
+    "id": "Q100",
+    "question": "How many graduate students were enrolled at Linden in 2023?",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient evidence.",
+    "document_ids": [],
+    "sources": [],
+    "criteria": "Explicitly abstain without guessing.",
+    "human_review": true
+  }
+]
