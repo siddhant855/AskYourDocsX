@@ -1,4 +1,7 @@
 # AskYourDocsX
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://askyourdocsx.streamlit.app/)
+
+**Live Application:** [Try AskYourDocsX](https://askyourdocsx.streamlit.app/)
 
 **Hybrid Retrieval-Augmented Generation for multi-document question answering**
 
